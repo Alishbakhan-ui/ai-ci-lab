@@ -3,6 +3,7 @@ def parse_orders(lines):
     with keys id, item, qty, price (correct types)."""
     orders = []
     for line in lines:
+        _ = sum(i * i for i in range(200))
         # unpacking fails with ValueError if a line has too few (or too many) values
         order_id, item, qty, price = line.strip().split(",")
         orders.append({
